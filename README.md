@@ -24,6 +24,7 @@ See [Contributing](.github/CONTRIBUTING.md).
 - [DIAMOND](https://github.com/kei-morisue/DIAMOND) - Java app for drawing diagrams.
 - [Flat-Folder](https://origamimagiro.github.io/flat-folder/) - Compute and analyze valid flat-foldable states of flat-foldable crease patterns ([Source Code](https://github.com/origamimagiro/flat-folder))
 - [FOLD](https://github.com/edemaine/fold) - A file format for describing origami models
+- [FoldBase](https://foldbase.net/fold) - A web-based editor for folding paper airplanes, with FOLD import and export
 - [Oriedita](https://oriedita.github.io) - Crease Pattern Editor based on Orihime ([Source Code](https://github.com/oriedita/oriedita))
 - [Origami Simulator](https://origamisimulator.org/) - Simulate folding origami designs ([Source Code](https://github.com/amandaghassaei/OrigamiSimulator))
 - [Origami-Editor](https://kairayzo.github.io/Origam.io/) - A web-based CP Editor ([Source Code](https://github.com/kairayzo/Origami-Editor))
